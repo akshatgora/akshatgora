@@ -1,4 +1,4 @@
-![Akshat Gora - Data Analyst](banner.png)
+![Akshat Gora - Data Analyst](./banner.png)
 # Hi, I'm Akshat Gora 👋
 
 ### Aspiring Data Analyst | Python | SQL | Excel | Power BI
